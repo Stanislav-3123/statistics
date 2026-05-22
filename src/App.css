@@ -1,0 +1,19 @@
+.login-form-container {
+    max-width: 400px;
+    margin: 150px auto;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: #1c1e26;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .4);
+    border: 1px solid #44475a;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
